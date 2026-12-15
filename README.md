@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/ry0929646-cyber/leetcode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/ry0929646-cyber/leetcode/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ry0929646-cyber/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0509-fibonacci-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0509-fibonacci-number) |
 | [1248-count-number-of-nice-subarrays](https://github.com/ry0929646-cyber/leetcode/tree/master/1248-count-number-of-nice-subarrays) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ry0929646-cyber/leetcode/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/ry0929646-cyber/leetcode/tree/master/0228-summary-ranges) |
 | [0240-search-a-2d-matrix-ii](https://github.com/ry0929646-cyber/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0414-third-maximum-number) |
 | [0496-next-greater-element-i](https://github.com/ry0929646-cyber/leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/ry0929646-cyber/leetcode/tree/master/0503-next-greater-element-ii) |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ry0929646-cyber/leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ry0929646-cyber/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/ry0929646-cyber/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [0424-longest-repeating-character-replacement](https://github.com/ry0929646-cyber/leetcode/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/ry0929646-cyber/leetcode/tree/master/0496-next-greater-element-i) |
 | [0904-fruit-into-baskets](https://github.com/ry0929646-cyber/leetcode/tree/master/0904-fruit-into-baskets) |
@@ -99,6 +102,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0240-search-a-2d-matrix-ii](https://github.com/ry0929646-cyber/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/ry0929646-cyber/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ry0929646-cyber/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
@@ -120,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ry0929646-cyber/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0414-third-maximum-number) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/ry0929646-cyber/leetcode/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
@@ -168,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/ry0929646-cyber/leetcode/tree/master/0268-missing-number) |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/ry0929646-cyber/leetcode/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Simulation
 |  |
